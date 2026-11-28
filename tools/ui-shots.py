@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the two real app-interface frames used on the homepage.
+"""Build the real app-interface frames used on the homepage.
 
 Both sources are real screenshots living with the apps themselves, outside this
 repo. Nothing here is illustration: the Dragify frame is the pack drawer as it
@@ -44,6 +44,24 @@ JOBS = [
     (
         "ui-straightpic-result",
         APPS / "StraightPic/Reference Photos/6 (rainbow result, stone building).PNG",
+        None,
+        (420, 640, 840),
+    ),
+    # DragSpot is live on the web before it is on the App Store, so its two
+    # frames are captures of dragspot.com itself, not the iPhone build: the
+    # Portland "Tonight" listing and the venue map, taken in Playwright's
+    # iPhone 15 Pro emulation (393x852 @3x) on 2026-11-27. The sources sit in
+    # the git-ignored Reference Images/dragspot/. Recapture once the iPhone app
+    # ships and the room should show the native app instead.
+    (
+        "ui-dragspot-tonight",
+        Path(__file__).resolve().parent.parent / "Reference Images/dragspot/web-tonight.png",
+        None,
+        (420, 640, 840),
+    ),
+    (
+        "ui-dragspot-map",
+        Path(__file__).resolve().parent.parent / "Reference Images/dragspot/web-map.png",
         None,
         (420, 640, 840),
     ),

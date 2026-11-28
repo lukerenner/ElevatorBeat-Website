@@ -762,7 +762,7 @@ textarea:focus-visible {
    the full size it ran to three and the third line crossed the pavilion. */
 .chapter--arrival h1 { font-size: clamp(42px, 5vw, 76px); max-width: 20ch; }
 
-/* THE SHELF. The arrival's job is to put the two apps in front of the visitor
+/* THE SHELF. The arrival's job is to put the apps in front of the visitor
    by name, icon and one plain line each, so nobody has to scroll to learn this
    is a studio that ships iPhone apps. Each tile is an outline button grown to
    hold an icon — the same hairline box and the same hover (border to full
@@ -770,9 +770,11 @@ textarea:focus-visible {
    so the hairline and the soft line hold up over the painting. */
 .app-shelf {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  /* Three tiles in a row where each still holds its line in two or three
+     lines of text (~300px); narrower, they wrap rather than squeeze. */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 16px;
-  max-width: 820px;
+  max-width: 1080px;
   margin: clamp(28px, 3vw, 40px) 0 0;
   padding: 0;
   list-style: none;

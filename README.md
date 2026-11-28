@@ -1,10 +1,10 @@
 # ElevatorBeat — elevatorbeat.com
 
 Marketing site for ElevatorBeat, a Portland art collective working in apps. Currently
-Dragify and StraightPic.
+Dragify, StraightPic and DragSpot.
 
 Positioning: *"A Portland art collective working in apps."* The page is structured as a
-building the collective works in: numbered floors, wall labels, two occupied rooms and a
+building the collective works in: numbered floors, wall labels, three occupied rooms and a
 directory on the ground floor. Dependency-free, hand-authored HTML/CSS/JS — no build step.
 
 ## Run locally
@@ -21,7 +21,7 @@ server, though relative links between pages work best served over HTTP.
 | File | Purpose |
 | --- | --- |
 | `index.html` | Home page — the seven-beat shot list (see below) |
-| `support.html` | App support (Dragify + StraightPic), links to contact |
+| `support.html` | App support (Dragify, StraightPic, DragSpot), links to contact |
 | `straightpic/` | StraightPic product + help page, with `privacy/`, `terms/` and `open-source/` beneath it |
 | `dragify/` | `privacy/`, `terms/`, `open-source/` redirect stubs to dragifyapp.com — stable URLs for App Store Connect, never a second copy |
 | `thanks.html` | Contact-form confirmation page — `noindex`, not in the sitemap |
@@ -86,6 +86,7 @@ contrast — there is no rule forcing paper and midnight to alternate.
 | **02** | Room 01, Dragify — wall label and a wall of looks behind a moving aperture | dark | `assets/img/dragify/*` |
 | — | Morning — the one daylight frame, and the one chapter with **ink type over a lifted scrim** | **paper over image** | `house-day-*` |
 | **02** | Room 02, StraightPic — wall label and two real captures from the app | paper | `ui-straightpic-editor-*`, `ui-straightpic-result-*` |
+| **03** | Room 03, DragSpot — wall label and two captures of the live site at phone width | dark | `ui-dragspot-tonight-*`, `ui-dragspot-map-*` |
 | **03** | The observation level — the empty floors, said plainly | dark | `band-mars-*` |
 | **GF** | Ground floor — the directory, then the footer bar | paper | — |
 
@@ -146,7 +147,8 @@ Two sources. The retro-futurist paintings come from `Reference Images/Retrofutur
 | `assets/img/dragify/*` | Dragify's own pack data — see below |
 | `straightpic-before/after-*` | `Apps/StraightPic/Reference Photos/Tower.jpg` — **unused**, kept on disk |
 | `ui-straightpic-editor-*`, `ui-straightpic-result-*` | two real captures from one session in the app |
-| `icon-dragify-*`, `icon-straightpic-*` | the apps' `AppIcon` assets |
+| `ui-dragspot-tonight-*`, `ui-dragspot-map-*` | dragspot.com captured at iPhone width (sources in git-ignored `Reference Images/dragspot/`); replace with the native app once it ships |
+| `icon-dragify-*`, `icon-straightpic-*`, `icon-dragspot-*` | the apps' `AppIcon` assets (DragSpot: `mobile/assets/icon.png`, the primary "Noir" icon) |
 
 **Upscaled masters.** The paintings were only ~1448px wide natively. The ones used as large
 art were run through Replicate (`nightmareai/real-esrgan`, `face_enhance=False` — it

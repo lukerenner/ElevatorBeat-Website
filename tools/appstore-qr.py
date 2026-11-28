@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render assets/img/qr-dragify.svg and qr-straightpic.svg — the desktop "scan to install" code.
+"""Render assets/img/qr-*.svg — the desktop "scan to install" (or "scan to open") codes.
 
 A committed SVG rather than a runtime QR library or a Google Charts URL: the
 code only changes when the App Store listing does, so generating it on every
@@ -37,6 +37,9 @@ SITE = Path(__file__).resolve().parent.parent
 URLS = {
     "qr-dragify.svg": "https://apps.apple.com/app/id6756401226",
     "qr-straightpic.svg": "https://apps.apple.com/app/id6816278709",
+    # DragSpot is a website first and its App Store listing does not exist yet,
+    # so its code opens the site. Swap in the short App Store URL once it ships.
+    "qr-dragspot.svg": "https://dragspot.com",
 }
 
 INK = "#08131F"     # --ink, the midnight ground
