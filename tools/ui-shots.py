@@ -50,7 +50,10 @@ JOBS = [
     # DragSpot is live on the web before it is on the App Store, so its two
     # frames are captures of dragspot.com itself, not the iPhone build: the
     # Portland "Tonight" listing and the venue map, taken in Playwright's
-    # iPhone 15 Pro emulation (393x852 @3x) on 2026-11-27. The sources sit in
+    # iPhone 15 Pro emulation (393x852 @3x) on 2026-11-27, with every date
+    # and show count hidden in the page before capture (date badges, the
+    # "November 27 · 3 shows" line, the map's "N shows at N venues") so the
+    # frames do not go stale. The sources sit in
     # the git-ignored Reference Images/dragspot/. Recapture once the iPhone app
     # ships and the room should show the native app instead.
     (
